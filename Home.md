@@ -1,5 +1,7 @@
 Welcome to the IaconClient wiki!  
   
+We're now in Beta!  
+  
 When setting up the client, be sure to setup the Almagnus1/IaconConfig repo at overrides\config .  
   
 Failure to do this will result in the client not having the configs. Have a separate repo for the configs allows for sychronization between the client and server, keeping both in sync.  
